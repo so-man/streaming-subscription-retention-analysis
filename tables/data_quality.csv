@@ -1,0 +1,9 @@
+Check,Result
+Subscription records,3069
+Unique customer IDs,2877
+Repeated customer IDs,192
+Missing created_date,0
+Missing canceled_date,1065
+Negative duration records,0
+Unique subscription costs,1
+Unique billing intervals,1

@@ -1,0 +1,25 @@
+LinkedIn project description
+
+I completed a customer retention and churn analysis project using a fictional streaming video subscription dataset from Maven Analytics.
+
+The goal was to understand why customers cancel and what actions could improve retention. I cleaned the data, created churn and duration fields, analyzed monthly subscription trends, built a retention curve, reviewed cohort behavior, and compared churn by payment status.
+
+Key findings:
+- Overall churn rate was 65.3%.
+- 64.6% of churned subscriptions canceled within 60 days.
+- Month 1 retention was 76.1%, dropping to 42.0% by month 3.
+- Unpaid subscriptions had a 92.5% churn rate.
+
+Recommendations focused on first 30 day onboarding, payment recovery, and early lifecycle retention campaigns.
+
+Resume bullet options
+
+- Analyzed 3,069 streaming subscription records to identify churn patterns, retention drop-offs, and payment-related risk signals.
+- Built customer status, subscription duration, monthly trend, and cohort retention views using Python and Excel.
+- Found that 64.6% of churned subscriptions canceled within 60 days, pointing to early lifecycle retention as the main improvement area.
+- Identified unpaid subscriptions as a high-risk segment with a 92.5% churn rate, supporting recommendations for payment recovery workflows.
+- Created a portfolio-ready case study report, Excel analysis workbook, charts, and SQL query examples.
+
+Short interview answer
+
+I used a public, fictional subscription dataset to analyze customer churn for a streaming platform. I defined churn using canceled_date, created duration fields, and analyzed retention by month and cohort. The biggest insight was that churn happens early, especially within 60 days, and unpaid subscriptions are much more likely to churn. My recommendations focused on improving onboarding, adding payment recovery flows, and running early lifecycle retention campaigns.

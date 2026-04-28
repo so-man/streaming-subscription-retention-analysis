@@ -1,0 +1,14 @@
+Metric,Value
+Analysis end date,2023-09-08
+Subscription records analyzed,"3,069"
+Unique customers,"2,877"
+Active subscriptions,"1,065"
+Churned subscriptions,"2,004"
+Active rate,34.7%
+Churn rate,65.3%
+Average duration or tenure,77.2 days
+Median duration or tenure,52 days
+Median duration for churned subscriptions,38 days
+Monthly subscription cost,$39
+Active monthly recurring revenue at analysis end,"$41,535"
+Monthly subscription value from churned records,"$78,156"
